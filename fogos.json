@@ -1,5 +1,79 @@
 {
-  "error": "rate_limit_exceeded",
-  "detail": "Too many requests. Please slow down or authenticate with an API key for higher limits.",
-  "requestAccessUrl": "https://api.fogos.pt/api/request-access"
+  "success": true,
+  "data": [
+    {
+      "_id": {
+        "$id": "20261729945"
+      },
+      "id": "20261729945",
+      "coords": true,
+      "dateTime": {
+        "sec": 1796713620
+      },
+      "date": "08-12-2026",
+      "hour": "07:07",
+      "location": "Leiria, Peniche, Peniche",
+      "aerial": 0,
+      "meios_aquaticos": 0,
+      "man": 2,
+      "terrain": 1,
+      "district": "Leiria",
+      "concelho": "Peniche",
+      "freguesia": "Peniche",
+      "dico": "1014",
+      "lat": 39.365998,
+      "lng": -9.395739,
+      "naturezaCode": "3109",
+      "natureza": "Gestão de Combustível",
+      "especieName": null,
+      "familiaName": null,
+      "statusCode": 5,
+      "statusColor": "B81E1F",
+      "status": "Em Curso",
+      "important": false,
+      "localidade": "Panha - Garcia Panha - Garcia",
+      "active": true,
+      "sadoId": "20261729945",
+      "sharepointId": 20261729945,
+      "extra": null,
+      "disappear": false,
+      "icnf": null,
+      "detailLocation": null,
+      "kml": null,
+      "kmlVost": null,
+      "pco": null,
+      "cos": null,
+      "heliFight": 0,
+      "heliCoord": 0,
+      "planeFight": 0,
+      "anepcDirectUpdate": false,
+      "regiao": "Lisboa e Vale do Tejo",
+      "sub_regiao": "Oeste",
+      "nearestWeatherStationId": 1200531,
+      "isFire": true,
+      "kind": "fire",
+      "weather": {
+        "stationId": 1200531,
+        "stationLocation": "Cabo Carvoeiro",
+        "stationDistance": 1.9,
+        "temperatura": null,
+        "humidade": 86,
+        "intensidadeVento": 4.3,
+        "intensidadeVentoKM": 15.5,
+        "idDireccVento": 2,
+        "direccVento": "NE",
+        "precAcumulada": 0,
+        "radiacao": null,
+        "pressao": 1032.3,
+        "date": "2026-12-09T01:00:00.000000Z"
+      },
+      "weatherWarnings": [],
+      "created": {
+        "sec": 1796714284
+      },
+      "updated": {
+        "sec": 1796714302
+      }
+    }
+  ]
 }
