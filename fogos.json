@@ -1,5 +1,83 @@
 {
-  "error": "rate_limit_exceeded",
-  "detail": "Too many requests. Please slow down or authenticate with an API key for higher limits.",
-  "requestAccessUrl": "https://api.fogos.pt/api/request-access"
+  "success": true,
+  "data": [
+    {
+      "_id": {
+        "$id": "20261757594"
+      },
+      "id": "20261757594",
+      "coords": true,
+      "dateTime": {
+        "sec": 1797202080
+      },
+      "date": "13-12-2026",
+      "hour": "22:48",
+      "location": "Aveiro, Castelo de Paiva, Raiva",
+      "aerial": 0,
+      "meios_aquaticos": 0,
+      "man": 4,
+      "terrain": 1,
+      "district": "Aveiro",
+      "concelho": "Castelo De Paiva",
+      "freguesia": "Raiva",
+      "dico": "0106",
+      "lat": 41.03092,
+      "lng": -8.33608,
+      "naturezaCode": "3103",
+      "natureza": "Mato",
+      "especieName": null,
+      "familiaName": null,
+      "statusCode": 7,
+      "statusColor": "6ABF59",
+      "status": "Em Resolução",
+      "important": false,
+      "localidade": "União Das Freguesias De Raiva, Pedorido E Paraíso Rua Da Portela, 4550 Castelo De Paiva, Portugal",
+      "active": true,
+      "sadoId": "20261757594",
+      "sharepointId": 20261757594,
+      "extra": null,
+      "disappear": false,
+      "icnf": {
+        "altitude": 0,
+        "fogacho": true,
+        "fontealerta": "112"
+      },
+      "detailLocation": "Rua da Portela. 4550 Castelo de Paiva. Portugal (Loureiro)",
+      "kml": null,
+      "kmlVost": null,
+      "pco": null,
+      "cos": null,
+      "heliFight": 0,
+      "heliCoord": 0,
+      "planeFight": 0,
+      "anepcDirectUpdate": false,
+      "regiao": "Norte",
+      "sub_regiao": "Tâmega e Sousa",
+      "nearestWeatherStationId": 1210669,
+      "isFire": true,
+      "kind": "fire",
+      "weather": {
+        "stationId": 1210669,
+        "stationLocation": "Arouca",
+        "stationDistance": 13,
+        "temperatura": 3.3,
+        "humidade": 98,
+        "intensidadeVento": 0.5,
+        "intensidadeVentoKM": 1.8,
+        "idDireccVento": 2,
+        "direccVento": "NE",
+        "precAcumulada": 0,
+        "radiacao": 0,
+        "pressao": null,
+        "date": "2026-12-13T22:00:00.000000Z"
+      },
+      "weatherWarnings": [],
+      "created": {
+        "sec": 1797202512
+      },
+      "updated": {
+        "sec": 1797204363
+      }
+    }
+  ]
 }
