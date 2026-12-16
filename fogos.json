@@ -3,46 +3,42 @@
   "data": [
     {
       "_id": {
-        "$id": "20261763517"
+        "$id": "20261765573"
       },
-      "id": "20261763517",
+      "id": "20261765573",
       "coords": true,
       "dateTime": {
-        "sec": 1797318720
+        "sec": 1797341580
       },
       "date": "15-12-2026",
-      "hour": "07:12",
-      "location": "Beja, Almodôvar, Almodôvar",
+      "hour": "13:33",
+      "location": "Bragança, Bragança, França",
       "aerial": 0,
       "meios_aquaticos": 0,
-      "man": 1,
-      "terrain": 1,
-      "district": "Beja",
-      "concelho": "Almodôvar",
-      "freguesia": "Almodôvar",
-      "dico": "0202",
-      "lat": 37.414,
-      "lng": -8.069762,
-      "naturezaCode": "3103",
-      "natureza": "Mato",
+      "man": 20,
+      "terrain": 5,
+      "district": "Bragança",
+      "concelho": "Bragança",
+      "freguesia": "França",
+      "dico": "0402",
+      "lat": 41.929286,
+      "lng": -6.759945,
+      "naturezaCode": "3111",
+      "natureza": "Queima",
       "especieName": null,
       "familiaName": null,
-      "statusCode": 8,
-      "statusColor": "BDBDBD",
-      "status": "Conclusão",
+      "statusCode": 4,
+      "statusColor": "FF6E02",
+      "status": "Despacho de 1º Alerta",
       "important": false,
-      "localidade": "Em 1148 Em 1148",
+      "localidade": "Montezinho Montezinho - Lama Grande",
       "active": true,
-      "sadoId": "20261763517",
-      "sharepointId": 20261763517,
+      "sadoId": "20261765573",
+      "sharepointId": 20261765573,
       "extra": null,
       "disappear": false,
-      "icnf": {
-        "altitude": 0,
-        "fogacho": true,
-        "fontealerta": "112"
-      },
-      "detailLocation": "LatLong(37.41400315.-8.06976220) - M1148. 7700 Almodôvar. Portugal (Armazem)",
+      "icnf": null,
+      "detailLocation": null,
       "kml": null,
       "kmlVost": null,
       "pco": null,
@@ -51,32 +47,128 @@
       "heliCoord": 0,
       "planeFight": 0,
       "anepcDirectUpdate": false,
-      "regiao": "Alentejo",
-      "sub_regiao": "Baixo Alentejo",
-      "nearestWeatherStationId": 1210861,
+      "regiao": "Norte",
+      "sub_regiao": "Terras de Trás-os-Montes",
+      "nearestWeatherStationId": 1200576,
       "isFire": true,
       "kind": "fire",
       "weather": {
-        "stationId": 1210861,
-        "stationLocation": "Almodôvar - Pico do Mu",
-        "stationDistance": 4.9,
-        "temperatura": 8.6,
-        "humidade": 93,
+        "stationId": 1200576,
+        "stationLocation": "Bragança (Aeródromo)",
+        "stationDistance": 9.1,
+        "temperatura": -1.4,
+        "humidade": 96,
         "intensidadeVento": null,
         "intensidadeVentoKM": null,
         "idDireccVento": 0,
         "direccVento": null,
         "precAcumulada": 0,
-        "radiacao": 1.6,
-        "pressao": 1028.6,
-        "date": "2026-12-15T07:00:00.000000Z"
+        "radiacao": null,
+        "pressao": 1033.2,
+        "date": "2026-12-16T02:00:00.000000Z"
       },
-      "weatherWarnings": [],
+      "weatherWarnings": [
+        {
+          "text": "Persistência superior a 48 horas, com possibilidade de formação de gelo em alguns locais.",
+          "awarenessTypeName": "Nevoeiro",
+          "idAreaAviso": "BGC",
+          "awarenessLevelID": "yellow",
+          "startTime": "2026-12-16T00:08:00",
+          "endTime": "2026-12-16T06:00:00"
+        }
+      ],
       "created": {
-        "sec": 1797320164
+        "sec": 1797342484
       },
       "updated": {
-        "sec": 1797322442
+        "sec": 1797342723
+      }
+    },
+    {
+      "_id": {
+        "$id": "20261766761"
+      },
+      "id": "20261766761",
+      "coords": true,
+      "dateTime": {
+        "sec": 1797354720
+      },
+      "date": "15-12-2026",
+      "hour": "17:12",
+      "location": "Castelo Branco, Covilhã, Vila Do Carvalho",
+      "aerial": 0,
+      "meios_aquaticos": 0,
+      "man": 0,
+      "terrain": 0,
+      "district": "Castelo Branco",
+      "concelho": "Covilhã",
+      "freguesia": "Vila Do Carvalho",
+      "dico": "0503",
+      "lat": 40.30319,
+      "lng": -7.48935,
+      "naturezaCode": "3103",
+      "natureza": "Mato",
+      "especieName": null,
+      "familiaName": null,
+      "statusCode": 8,
+      "statusColor": "BDBDBD",
+      "status": "Conclusão",
+      "important": false,
+      "localidade": "União Das Freguesias De Cantar-galo E Vila Do Carvalho Rua Ramal Do Canhoso 52, 6200-237 Covilhã, Portugal",
+      "active": true,
+      "sadoId": "20261766761",
+      "sharepointId": 20261766761,
+      "extra": null,
+      "disappear": false,
+      "icnf": {
+        "altitude": 0,
+        "fogacho": true,
+        "fontealerta": "112"
+      },
+      "detailLocation": "Rua Ramal do Canhoso 52. 6200-237 Covilhã. Portugal (Lameiro da Moita)",
+      "kml": null,
+      "kmlVost": null,
+      "pco": null,
+      "cos": null,
+      "heliFight": 0,
+      "heliCoord": 0,
+      "planeFight": 0,
+      "anepcDirectUpdate": false,
+      "regiao": "Centro",
+      "sub_regiao": "Beiras e Serra da Estrela",
+      "nearestWeatherStationId": 1210687,
+      "isFire": true,
+      "kind": "fire",
+      "weather": {
+        "stationId": 1210687,
+        "stationLocation": "Covilhã (Aeródromo)",
+        "stationDistance": 4.4,
+        "temperatura": 3.7,
+        "humidade": 97,
+        "intensidadeVento": 0.5,
+        "intensidadeVentoKM": 1.8,
+        "idDireccVento": 6,
+        "direccVento": "SW",
+        "precAcumulada": 0,
+        "radiacao": 0,
+        "pressao": null,
+        "date": "2026-12-16T02:00:00.000000Z"
+      },
+      "weatherWarnings": [
+        {
+          "text": "Queda de neve acima de 1400 m, com acumulação até 10 cm nos pontos mais altos da Serra da Estrela.\n\nImpactos Prováveis: Perturbação causada por queda de neve com acumulação e possível formação de gelo (p. ex., vias condicionadas ou interditas, danos em estruturas ou árvores, abastecimentos locais prejudicados).",
+          "awarenessTypeName": "Neve",
+          "idAreaAviso": "CBO",
+          "awarenessLevelID": "yellow",
+          "startTime": "2026-12-16T12:00:00",
+          "endTime": "2026-12-17T06:00:00"
+        }
+      ],
+      "created": {
+        "sec": 1797355325
+      },
+      "updated": {
+        "sec": 1797366843
       }
     }
   ]
