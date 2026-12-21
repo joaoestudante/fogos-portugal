@@ -1,5 +1,83 @@
 {
-  "error": "rate_limit_exceeded",
-  "detail": "Too many requests. Please slow down or authenticate with an API key for higher limits.",
-  "requestAccessUrl": "https://api.fogos.pt/api/request-access"
+  "success": true,
+  "data": [
+    {
+      "_id": {
+        "$id": "20261796906"
+      },
+      "id": "20261796906",
+      "coords": true,
+      "dateTime": {
+        "sec": 1797881520
+      },
+      "date": "21-12-2026",
+      "hour": "19:32",
+      "location": "Guarda, Sabugal, Aldeia Da Ponte",
+      "aerial": 0,
+      "meios_aquaticos": 0,
+      "man": 4,
+      "terrain": 2,
+      "district": "Guarda",
+      "concelho": "Sabugal",
+      "freguesia": "Aldeia Da Ponte",
+      "dico": "0911",
+      "lat": 40.40491,
+      "lng": -6.880248,
+      "naturezaCode": "3111",
+      "natureza": "Queima",
+      "especieName": null,
+      "familiaName": null,
+      "statusCode": 8,
+      "statusColor": "BDBDBD",
+      "status": "Conclusão",
+      "important": false,
+      "localidade": "Aldeia Da Ponte Avenida De Santo António, 6320 Sabugal, Portugal",
+      "active": true,
+      "sadoId": "20261796906",
+      "sharepointId": 20261796906,
+      "extra": null,
+      "disappear": false,
+      "icnf": {
+        "altitude": 0,
+        "fogacho": true,
+        "fontealerta": "112"
+      },
+      "detailLocation": "Avenida de Santo António. 6320 Sabugal. Portugal (EN233-3 (EN233-3) Km 23)",
+      "kml": null,
+      "kmlVost": null,
+      "pco": null,
+      "cos": null,
+      "heliFight": 0,
+      "heliCoord": 0,
+      "planeFight": 0,
+      "anepcDirectUpdate": false,
+      "regiao": "Centro",
+      "sub_regiao": "Beiras e Serra da Estrela",
+      "nearestWeatherStationId": 1210800,
+      "isFire": true,
+      "kind": "fire",
+      "weather": {
+        "stationId": 1210800,
+        "stationLocation": "Sabugal, Martim Rei",
+        "stationDistance": 15.2,
+        "temperatura": 7.4,
+        "humidade": 99,
+        "intensidadeVento": 2.6,
+        "intensidadeVentoKM": 9.4,
+        "idDireccVento": 5,
+        "direccVento": "S",
+        "precAcumulada": 0,
+        "radiacao": 0,
+        "pressao": null,
+        "date": "2026-12-21T22:00:00.000000Z"
+      },
+      "weatherWarnings": [],
+      "created": {
+        "sec": 1797882003
+      },
+      "updated": {
+        "sec": 1797884765
+      }
+    }
+  ]
 }
