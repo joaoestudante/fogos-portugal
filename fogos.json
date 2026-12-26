@@ -56,7 +56,21 @@
       "nearestWeatherStationId": 1210702,
       "isFire": true,
       "kind": "fire",
-      "weather": null,
+      "weather": {
+        "stationId": 1210702,
+        "stationLocation": "Aveiro (Universidade)",
+        "stationDistance": 16.4,
+        "temperatura": 15.5,
+        "humidade": 65,
+        "intensidadeVento": 1,
+        "intensidadeVentoKM": 3.6,
+        "idDireccVento": 1,
+        "direccVento": "N",
+        "precAcumulada": 0,
+        "radiacao": 248.4,
+        "pressao": 1034.2,
+        "date": "2026-12-26T17:00:00.000000Z"
+      },
       "weatherWarnings": [],
       "created": {
         "sec": 1798282828
@@ -124,16 +138,16 @@
         "stationId": 1210739,
         "stationLocation": "Torres Vedras, Dois Portos",
         "stationDistance": 9.9,
-        "temperatura": 18,
-        "humidade": 47,
-        "intensidadeVento": 3.3,
-        "intensidadeVentoKM": 11.9,
-        "idDireccVento": 8,
-        "direccVento": "NW",
+        "temperatura": 16,
+        "humidade": 49,
+        "intensidadeVento": 2.3,
+        "intensidadeVentoKM": 8.3,
+        "idDireccVento": 9,
+        "direccVento": "N",
         "precAcumulada": 0,
-        "radiacao": 1744.3,
+        "radiacao": 401.2,
         "pressao": null,
-        "date": "2026-12-26T13:00:00.000000Z"
+        "date": "2026-12-26T17:00:00.000000Z"
       },
       "weatherWarnings": [],
       "created": {
@@ -145,26 +159,26 @@
     },
     {
       "_id": {
-        "$id": "20261817747"
+        "$id": "20261817845"
       },
-      "id": "20261817747",
+      "id": "20261817845",
       "coords": true,
       "dateTime": {
-        "sec": 1798293240
+        "sec": 1798294440
       },
       "date": "26-12-2026",
-      "hour": "13:54",
-      "location": "Braga, Póvoa De Lanhoso, Louredo",
+      "hour": "14:14",
+      "location": "Vila Real, Montalegre, Chã",
       "aerial": -1,
       "meios_aquaticos": -1,
       "man": -1,
       "terrain": -1,
-      "district": "Braga",
-      "concelho": "Póvoa De Lanhoso",
-      "freguesia": "Louredo Sem informação do número de meios neste momento. Informação recolhida via Fogos.pt",
-      "dico": "30916",
-      "lat": 41.5450550005171,
-      "lng": -8.28415299998389,
+      "district": "Vila Real",
+      "concelho": "Montalegre",
+      "freguesia": "Chã Sem informação do número de meios neste momento. Informação recolhida via Fogos.pt",
+      "dico": "170604",
+      "lat": 41.7814299996694,
+      "lng": -7.78480099995931,
       "naturezaCode": "3103",
       "natureza": "Mato",
       "especieName": null,
@@ -173,18 +187,18 @@
       "statusColor": "B81E1F",
       "status": "Em Curso",
       "important": false,
-      "localidade": "Ventosela (Borrães)",
+      "localidade": "Latlong(41.78142733.-7.78480100) - M509-1. 5470 Montalegre. Portugal (São Gonçalo)",
       "active": true,
-      "sadoId": "20261817747",
-      "sharepointId": 20261817747,
+      "sadoId": "20261817845",
+      "sharepointId": 20261817845,
       "extra": null,
       "disappear": false,
       "icnf": {
         "altitude": 0,
         "fogacho": true,
-        "fontealerta": "Bombeiros"
+        "fontealerta": "112"
       },
-      "detailLocation": "Ventosela (Borrães)",
+      "detailLocation": "São Vicente da Chã",
       "kml": null,
       "kmlVost": null,
       "pco": null,
@@ -195,30 +209,108 @@
       "anepcDirectUpdate": false,
       "regiao": false,
       "sub_regiao": false,
-      "nearestWeatherStationId": 6212124,
+      "nearestWeatherStationId": 1210611,
       "isFire": true,
       "kind": "fire",
       "weather": {
-        "stationId": 6212124,
-        "stationLocation": "Braga (CIM)",
-        "stationDistance": 11.8,
-        "temperatura": 14.5,
+        "stationId": 1210611,
+        "stationLocation": "Montalegre",
+        "stationDistance": 4.6,
+        "temperatura": 9.8,
         "humidade": 50,
-        "intensidadeVento": 2.9,
-        "intensidadeVentoKM": 10.4,
-        "idDireccVento": 8,
-        "direccVento": "NW",
+        "intensidadeVento": 1.6,
+        "intensidadeVentoKM": 5.8,
+        "idDireccVento": 7,
+        "direccVento": "W",
         "precAcumulada": 0,
-        "radiacao": 1438.1,
-        "pressao": 1035.6,
-        "date": "2026-12-26T13:00:00.000000Z"
+        "radiacao": 96.2,
+        "pressao": null,
+        "date": "2026-12-26T17:00:00.000000Z"
       },
       "weatherWarnings": [],
       "created": {
-        "sec": 1798293638
+        "sec": 1798295110
       },
       "updated": {
-        "sec": 1798293663
+        "sec": 1798300805
+      }
+    },
+    {
+      "_id": {
+        "$id": "20261818706"
+      },
+      "id": "20261818706",
+      "coords": true,
+      "dateTime": {
+        "sec": 1798306440
+      },
+      "date": "26-12-2026",
+      "hour": "17:34",
+      "location": "Braga, Vieira Do Minho, Louredo",
+      "aerial": -1,
+      "meios_aquaticos": -1,
+      "man": -1,
+      "terrain": -1,
+      "district": "Braga",
+      "concelho": "Vieira Do Minho",
+      "freguesia": "Louredo Sem informação do número de meios neste momento. Informação recolhida via Fogos.pt",
+      "dico": "31109",
+      "lat": 41.6801099999746,
+      "lng": -8.11329700046115,
+      "naturezaCode": "3103",
+      "natureza": "Mato",
+      "especieName": null,
+      "familiaName": null,
+      "statusCode": 7,
+      "statusColor": "65C4ED",
+      "status": "Em Resolução",
+      "important": false,
+      "localidade": "Latlong(41.68011413.-8.11329764) - N103. 4850 Vieira Do Minho. Portugal (sudro)",
+      "active": true,
+      "sadoId": "20261818706",
+      "sharepointId": 20261818706,
+      "extra": null,
+      "disappear": false,
+      "icnf": {
+        "altitude": 0,
+        "fogacho": true,
+        "fontealerta": "112"
+      },
+      "detailLocation": "LatLong(41.68011413.-8.11329764) - N103. 4850 Vieira do Minho. Portugal (Sudro)",
+      "kml": null,
+      "kmlVost": null,
+      "pco": null,
+      "cos": null,
+      "heliFight": 0,
+      "heliCoord": 0,
+      "planeFight": 0,
+      "anepcDirectUpdate": false,
+      "regiao": false,
+      "sub_regiao": false,
+      "nearestWeatherStationId": 1210619,
+      "isFire": true,
+      "kind": "fire",
+      "weather": {
+        "stationId": 1210619,
+        "stationLocation": "Cabril",
+        "stationDistance": 9,
+        "temperatura": 12.9,
+        "humidade": 57,
+        "intensidadeVento": 1,
+        "intensidadeVentoKM": 3.6,
+        "idDireccVento": 5,
+        "direccVento": "S",
+        "precAcumulada": 0,
+        "radiacao": null,
+        "pressao": null,
+        "date": "2026-12-26T17:00:00.000000Z"
+      },
+      "weatherWarnings": [],
+      "created": {
+        "sec": 1798307112
+      },
+      "updated": {
+        "sec": 1798308041
       }
     }
   ]
