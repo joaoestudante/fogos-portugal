@@ -138,16 +138,16 @@
         "stationId": 1210739,
         "stationLocation": "Torres Vedras, Dois Portos",
         "stationDistance": 9.9,
-        "temperatura": 12.1,
-        "humidade": 96,
-        "intensidadeVento": 1.6,
-        "intensidadeVentoKM": 5.8,
+        "temperatura": 13,
+        "humidade": 91,
+        "intensidadeVento": 4.5,
+        "intensidadeVentoKM": 16.2,
         "idDireccVento": 0,
         "direccVento": null,
         "precAcumulada": 0,
         "radiacao": 0,
         "pressao": null,
-        "date": "2026-12-27T00:00:00.000000Z"
+        "date": "2026-12-27T07:00:00.000000Z"
       },
       "weatherWarnings": [],
       "created": {
@@ -216,16 +216,16 @@
         "stationId": 1210611,
         "stationLocation": "Montalegre",
         "stationDistance": 4.6,
-        "temperatura": 7.6,
-        "humidade": 89,
-        "intensidadeVento": 2.1,
-        "intensidadeVentoKM": 7.6,
+        "temperatura": 6.9,
+        "humidade": 99,
+        "intensidadeVento": 2.9,
+        "intensidadeVentoKM": 10.4,
         "idDireccVento": 1,
         "direccVento": "N",
         "precAcumulada": 0,
         "radiacao": 0,
         "pressao": null,
-        "date": "2026-12-27T00:00:00.000000Z"
+        "date": "2026-12-27T07:00:00.000000Z"
       },
       "weatherWarnings": [],
       "created": {
@@ -233,6 +233,84 @@
       },
       "updated": {
         "sec": 1798300805
+      }
+    },
+    {
+      "_id": {
+        "$id": "20261820719"
+      },
+      "id": "20261820719",
+      "coords": true,
+      "dateTime": {
+        "sec": 1798357800
+      },
+      "date": "27-12-2026",
+      "hour": "07:50",
+      "location": "Faro, Faro, Faro (Sé)",
+      "aerial": -1,
+      "meios_aquaticos": -1,
+      "man": -1,
+      "terrain": -1,
+      "district": "Faro",
+      "concelho": "Faro",
+      "freguesia": "Faro (Sé) Sem informação do número de meios neste momento. Informação recolhida via Fogos.pt",
+      "dico": "80505",
+      "lat": 37.0343200000127,
+      "lng": -7.90174500001801,
+      "naturezaCode": "3103",
+      "natureza": "Mato",
+      "especieName": null,
+      "familiaName": null,
+      "statusCode": 5,
+      "statusColor": "B81E1F",
+      "status": "Em Curso",
+      "important": false,
+      "localidade": "M522 (areal Gordo)",
+      "active": true,
+      "sadoId": "20261820719",
+      "sharepointId": 20261820719,
+      "extra": null,
+      "disappear": false,
+      "icnf": {
+        "altitude": 0,
+        "agricola": true,
+        "fontealerta": "112"
+      },
+      "detailLocation": "M522 (Areal Gordo)",
+      "kml": null,
+      "kmlVost": null,
+      "pco": null,
+      "cos": null,
+      "heliFight": 0,
+      "heliCoord": 0,
+      "planeFight": 0,
+      "anepcDirectUpdate": false,
+      "regiao": false,
+      "sub_regiao": false,
+      "nearestWeatherStationId": 1200554,
+      "isFire": true,
+      "kind": "fire",
+      "weather": {
+        "stationId": 1200554,
+        "stationLocation": "Faro (Aeródromo)",
+        "stationDistance": 6.5,
+        "temperatura": 11.2,
+        "humidade": 51,
+        "intensidadeVento": 3.7,
+        "intensidadeVentoKM": 13.3,
+        "idDireccVento": 2,
+        "direccVento": "NE",
+        "precAcumulada": 0,
+        "radiacao": 0,
+        "pressao": 1029,
+        "date": "2026-12-27T07:00:00.000000Z"
+      },
+      "weatherWarnings": [],
+      "created": {
+        "sec": 1798358438
+      },
+      "updated": {
+        "sec": 1798358456
       }
     }
   ]
