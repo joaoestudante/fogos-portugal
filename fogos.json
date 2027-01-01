@@ -3,42 +3,46 @@
   "data": [
     {
       "_id": {
-        "$id": "20261842606"
+        "$id": "20270000570"
       },
-      "id": "20261842606",
+      "id": "20270000570",
       "coords": true,
       "dateTime": {
-        "sec": 1798752780
+        "sec": 1798771140
       },
-      "date": "31-12-2026",
-      "hour": "21:33",
-      "location": "Coimbra, Arganil, Pomares",
+      "date": "01-01-2027",
+      "hour": "02:39",
+      "location": "Lisboa, Oeiras, Oeiras E S. Julião Da Barra, Paço De Arcos E Caxias",
       "aerial": 0,
       "meios_aquaticos": 0,
-      "man": 6,
-      "terrain": 2,
-      "district": "Coimbra",
-      "concelho": "Arganil",
-      "freguesia": "Pomares",
-      "dico": "0601",
-      "lat": 40.27068,
-      "lng": -7.89421,
-      "naturezaCode": "3111",
-      "natureza": "Queima",
+      "man": 5,
+      "terrain": 1,
+      "district": "Lisboa",
+      "concelho": "Oeiras",
+      "freguesia": "Oeiras E S. Julião Da Barra, Paço De Arcos E Caxias",
+      "dico": "1110",
+      "lat": 38.69842,
+      "lng": -9.296032,
+      "naturezaCode": "3103",
+      "natureza": "Mato",
       "especieName": null,
       "familiaName": null,
       "statusCode": 8,
       "statusColor": "BDBDBD",
       "status": "Conclusão",
       "important": false,
-      "localidade": "Corgas  ---",
+      "localidade": "União Das Freguesias De Oeiras E São Julião Da Barra, Paço De Arcos E Caxias (Fa)  Eb 2 3 Doutor Joaquim Barros, Avenida Elvira Velez, 2770 Oeiras, Portugal",
       "active": true,
-      "sadoId": "20261842606",
-      "sharepointId": 20261842606,
+      "sadoId": "20270000570",
+      "sharepointId": 20270000570,
       "extra": null,
       "disappear": false,
-      "icnf": null,
-      "detailLocation": null,
+      "icnf": {
+        "altitude": 0,
+        "fogacho": true,
+        "fontealerta": "112"
+      },
+      "detailLocation": "EB 2 3 Doutor Joaquim Barros. Avenida Elvira Velez. 2770 Oeiras. Portugal (Tapada do Macho)",
       "kml": null,
       "kmlVost": null,
       "pco": null,
@@ -47,49 +51,49 @@
       "heliCoord": 0,
       "planeFight": 0,
       "anepcDirectUpdate": false,
-      "regiao": "Centro",
-      "sub_regiao": "Região de Coimbra",
-      "nearestWeatherStationId": 6213611,
+      "regiao": "Lisboa e Vale do Tejo",
+      "sub_regiao": "Grande Lisboa",
+      "nearestWeatherStationId": 6215360,
       "isFire": true,
       "kind": "fire",
       "weather": {
-        "stationId": 6213611,
-        "stationLocation": "Arganil / Aeródromo (CIM)",
-        "stationDistance": 6.8,
-        "temperatura": 3.8,
-        "humidade": 99,
-        "intensidadeVento": 1.1,
-        "intensidadeVentoKM": 4,
-        "idDireccVento": 1,
+        "stationId": 6215360,
+        "stationLocation": "Oeiras / Vila Fria (CMO)",
+        "stationDistance": 2.8,
+        "temperatura": 8.8,
+        "humidade": 88,
+        "intensidadeVento": 2.9,
+        "intensidadeVentoKM": 10.4,
+        "idDireccVento": 9,
         "direccVento": "N",
         "precAcumulada": 0,
-        "radiacao": null,
-        "pressao": null,
-        "date": "2026-12-31T21:00:00.000000Z"
+        "radiacao": 0,
+        "pressao": 1028.5,
+        "date": "2027-01-01T02:00:00.000000Z"
       },
       "weatherWarnings": [
         {
-          "text": "Ondas de noroeste com 5 a 5,5 metros de altura significativa e período de 15 a 16 segundos, podendo atingir 10 metros de altura máxima.\n\nImpactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.",
+          "text": "Ondas de noroeste com 5 a 5,5 metros de altura significativa e período de 15 a 16 segundos, podendo atingir 10 metros de altura máxima.\n\n\nImpactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.",
           "awarenessTypeName": "Agitação Marítima",
-          "idAreaAviso": "CBR",
+          "idAreaAviso": "LSB",
           "awarenessLevelID": "orange",
-          "startTime": "2026-12-31T19:15:00",
-          "endTime": "2027-01-01T06:00:00"
+          "startTime": "2027-01-01T02:05:00",
+          "endTime": "2027-01-01T09:00:00"
         },
         {
           "text": "Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. \n\nImpactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.",
           "awarenessTypeName": "Agitação Marítima",
-          "idAreaAviso": "CBR",
+          "idAreaAviso": "LSB",
           "awarenessLevelID": "yellow",
-          "startTime": "2027-01-01T06:00:00",
+          "startTime": "2027-01-01T09:00:00",
           "endTime": "2027-01-02T18:00:00"
         }
       ],
       "created": {
-        "sec": 1798753563
+        "sec": 1798771806
       },
       "updated": {
-        "sec": 1798755964
+        "sec": 1798773365
       }
     }
   ]
